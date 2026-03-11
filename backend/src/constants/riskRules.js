@@ -1,0 +1,9 @@
+const RISK_RULES = Object.freeze({
+  SERVICE_DUE_AFTER_DAYS: 30,
+  URGENT_ERROR_COUNT_THRESHOLD: 5,
+  FAN_RPM_URGENT_VALUE: 0
+});
+
+module.exports = {
+  RISK_RULES
+};

@@ -1,0 +1,15 @@
+const MODULE_STATUS = Object.freeze({
+  HEALTHY: "HEALTHY",
+  SERVICE_DUE: "SERVICE_DUE",
+  URGENT: "URGENT"
+});
+
+const AT_RISK_STATUSES = Object.freeze([
+  MODULE_STATUS.SERVICE_DUE,
+  MODULE_STATUS.URGENT
+]);
+
+module.exports = {
+  MODULE_STATUS,
+  AT_RISK_STATUSES
+};
